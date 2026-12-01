@@ -1,0 +1,8 @@
+dotnet new webapi -n BackendApi --no-https
+The template "ASP.NET Core Web API" was created successfully.
+
+Processing post-creation actions...
+Restoring D:\Mogahed\Private_Projects\devops-fullstack-app\BackendApi\BackendApi.csproj:
+  Determining projects to restore...
+  Restored D:\Mogahed\Private_Projects\devops-fullstack-app\BackendApi\BackendApi.csproj (in 47.21 sec).
+Restore succeeded.
