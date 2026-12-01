@@ -1,0 +1,8 @@
+# .NET build folders
+bin/
+obj/
+
+# Temporary & Backup files
+*.docx
+~$*
+*Copy*
